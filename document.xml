@@ -1,0 +1,1028 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<w:document
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:o="urn:schemas-microsoft-com:office:office"
+        xmlns:v="urn:schemas-microsoft-com:vml"
+        xmlns:w="http://schemas.openxmlformats.org/wordprocessingml/2006/main"
+        xmlns:w14="http://schemas.microsoft.com/office/word/2010/wordml"
+        mc:Ignorable="w14 w15 w16se w16cid w16 w16cex w16sdtdh w16sdtfl w16du wp14">
+    <w:body>
+        <w:p w14:paraId="315EA3AC" w14:textId="77777777" w:rsidR="00095FF9" w:rsidRDefault="00095FF9"
+             w:rsidP="00095FF9">
+            <w:pPr>
+                <w:rPr>
+                    <w:b/>
+                    <w:bCs/>
+                    <w:noProof/>
+                </w:rPr>
+            </w:pPr>
+        </w:p>
+        <w:p w14:paraId="0A0261F8" w14:textId="77777777" w:rsidR="00095FF9" w:rsidRPr="00095FF9"
+             w:rsidRDefault="00095FF9" w:rsidP="00095FF9">
+            <w:pPr>
+                <w:rPr>
+                    <w:b/>
+                    <w:bCs/>
+                    <w:noProof/>
+                    <w:sz w:val="36"/>
+                    <w:szCs w:val="36"/>
+                </w:rPr>
+            </w:pPr>
+            <w:r w:rsidRPr="00095FF9">
+                <w:rPr>
+                    <w:b/>
+                    <w:bCs/>
+                    <w:noProof/>
+                    <w:sz w:val="36"/>
+                    <w:szCs w:val="36"/>
+                </w:rPr>
+                <w:t>FACTURA</w:t>
+            </w:r>
+        </w:p>
+        <w:p w14:paraId="72865CD2" w14:textId="03F6E2A5" w:rsidR="00095FF9" w:rsidRDefault="00095FF9"
+             w:rsidP="00095FF9">
+            <w:pPr>
+                <w:rPr>
+                    <w:b/>
+                    <w:bCs/>
+                    <w:noProof/>
+                </w:rPr>
+            </w:pPr>
+            <w:r w:rsidRPr="00095FF9">
+                <w:rPr>
+                    <w:b/>
+                    <w:bCs/>
+                    <w:noProof/>
+                </w:rPr>
+                <w:pict w14:anchorId="22D96B9E">
+                    <v:rect id="_x0000_i1110" style="width:0;height:1.5pt" o:hralign="center" o:hrstd="t" o:hr="t"
+                            fillcolor="#a0a0a0" stroked="f"/>
+                </w:pict>
+            </w:r>
+        </w:p>
+        <w:p w14:paraId="1701DE4D" w14:textId="16B9D754" w:rsidR="00095FF9" w:rsidRPr="00095FF9"
+             w:rsidRDefault="00095FF9" w:rsidP="00095FF9">
+            <w:pPr>
+                <w:rPr>
+                    <w:noProof/>
+                </w:rPr>
+            </w:pPr>
+            <w:r w:rsidRPr="00095FF9">
+                <w:rPr>
+                    <w:b/>
+                    <w:bCs/>
+                    <w:noProof/>
+                </w:rPr>
+                <w:t>%NOMBRE_EMPRESA%</w:t>
+            </w:r>
+            <w:r w:rsidRPr="00095FF9">
+                <w:rPr>
+                    <w:noProof/>
+                </w:rPr>
+                <w:br/>
+                <w:t>%DIRECCION_EMPRESA%</w:t>
+            </w:r>
+            <w:r w:rsidRPr="00095FF9">
+                <w:rPr>
+                    <w:noProof/>
+                </w:rPr>
+                <w:br/>
+                <w:t>%CIUDAD_EMPRESA%, %CODIGO_POSTAL_EMPRESA%</w:t>
+            </w:r>
+            <w:r w:rsidRPr="00095FF9">
+                <w:rPr>
+                    <w:noProof/>
+                </w:rPr>
+                <w:br/>
+                <w:t>%TELEFONO_EMPRESA%</w:t>
+            </w:r>
+            <w:r w:rsidRPr="00095FF9">
+                <w:rPr>
+                    <w:noProof/>
+                </w:rPr>
+                <w:br/>
+                <w:t>%EMAIL_EMPRESA%</w:t>
+            </w:r>
+            <w:r w:rsidRPr="00095FF9">
+                <w:rPr>
+                    <w:noProof/>
+                </w:rPr>
+                <w:br/>
+                <w:t>RFC: %RFC_EMPRESA%</w:t>
+            </w:r>
+        </w:p>
+        <w:p w14:paraId="3DB9E699" w14:textId="77777777" w:rsidR="00095FF9" w:rsidRPr="00095FF9"
+             w:rsidRDefault="00095FF9" w:rsidP="00095FF9">
+            <w:pPr>
+                <w:rPr>
+                    <w:noProof/>
+                </w:rPr>
+            </w:pPr>
+            <w:r w:rsidRPr="00095FF9">
+                <w:rPr>
+                    <w:noProof/>
+                </w:rPr>
+                <w:pict w14:anchorId="04D21289">
+                    <v:rect id="_x0000_i1088" style="width:0;height:1.5pt" o:hralign="center" o:hrstd="t" o:hr="t"
+                            fillcolor="#a0a0a0" stroked="f"/>
+                </w:pict>
+            </w:r>
+        </w:p>
+        <w:p w14:paraId="1FD03F05" w14:textId="77777777" w:rsidR="00095FF9" w:rsidRPr="00095FF9"
+             w:rsidRDefault="00095FF9" w:rsidP="00095FF9">
+            <w:pPr>
+                <w:rPr>
+                    <w:noProof/>
+                </w:rPr>
+            </w:pPr>
+            <w:r w:rsidRPr="00095FF9">
+                <w:rPr>
+                    <w:b/>
+                    <w:bCs/>
+                    <w:noProof/>
+                </w:rPr>
+                <w:t>FACTURA N°:</w:t>
+            </w:r>
+            <w:r w:rsidRPr="00095FF9">
+                <w:rPr>
+                    <w:noProof/>
+                </w:rPr>
+                <w:t xml:space="preserve"> %NUMERO_FACTURA%</w:t>
+            </w:r>
+            <w:r w:rsidRPr="00095FF9">
+                <w:rPr>
+                    <w:noProof/>
+                </w:rPr>
+                <w:br/>
+            </w:r>
+            <w:r w:rsidRPr="00095FF9">
+                <w:rPr>
+                    <w:b/>
+                    <w:bCs/>
+                    <w:noProof/>
+                </w:rPr>
+                <w:t>FECHA:</w:t>
+            </w:r>
+            <w:r w:rsidRPr="00095FF9">
+                <w:rPr>
+                    <w:noProof/>
+                </w:rPr>
+                <w:t xml:space="preserve"> %FECHA_FACTURA%</w:t>
+            </w:r>
+            <w:r w:rsidRPr="00095FF9">
+                <w:rPr>
+                    <w:noProof/>
+                </w:rPr>
+                <w:br/>
+            </w:r>
+            <w:r w:rsidRPr="00095FF9">
+                <w:rPr>
+                    <w:b/>
+                    <w:bCs/>
+                    <w:noProof/>
+                </w:rPr>
+                <w:t>VENCIMIENTO:</w:t>
+            </w:r>
+            <w:r w:rsidRPr="00095FF9">
+                <w:rPr>
+                    <w:noProof/>
+                </w:rPr>
+                <w:t xml:space="preserve"> %FECHA_VENCIMIENTO%</w:t>
+            </w:r>
+        </w:p>
+        <w:p w14:paraId="130E6894" w14:textId="77777777" w:rsidR="00095FF9" w:rsidRPr="00095FF9"
+             w:rsidRDefault="00095FF9" w:rsidP="00095FF9">
+            <w:pPr>
+                <w:rPr>
+                    <w:noProof/>
+                </w:rPr>
+            </w:pPr>
+            <w:r w:rsidRPr="00095FF9">
+                <w:rPr>
+                    <w:noProof/>
+                </w:rPr>
+                <w:pict w14:anchorId="0A1DD7E8">
+                    <v:rect id="_x0000_i1089" style="width:0;height:1.5pt" o:hralign="center" o:hrstd="t" o:hr="t"
+                            fillcolor="#a0a0a0" stroked="f"/>
+                </w:pict>
+            </w:r>
+        </w:p>
+        <w:p w14:paraId="2ACEAD5D" w14:textId="77777777" w:rsidR="00095FF9" w:rsidRPr="00095FF9"
+             w:rsidRDefault="00095FF9" w:rsidP="00095FF9">
+            <w:pPr>
+                <w:rPr>
+                    <w:noProof/>
+                </w:rPr>
+            </w:pPr>
+            <w:r w:rsidRPr="00095FF9">
+                <w:rPr>
+                    <w:b/>
+                    <w:bCs/>
+                    <w:noProof/>
+                </w:rPr>
+                <w:t>FACTURAR A:</w:t>
+            </w:r>
+            <w:r w:rsidRPr="00095FF9">
+                <w:rPr>
+                    <w:noProof/>
+                </w:rPr>
+                <w:br/>
+                <w:t>%NOMBRE_CLIENTE%</w:t>
+            </w:r>
+            <w:r w:rsidRPr="00095FF9">
+                <w:rPr>
+                    <w:noProof/>
+                </w:rPr>
+                <w:br/>
+                <w:t>%DIRECCION_CLIENTE%</w:t>
+            </w:r>
+            <w:r w:rsidRPr="00095FF9">
+                <w:rPr>
+                    <w:noProof/>
+                </w:rPr>
+                <w:br/>
+                <w:t>%CIUDAD_CLIENTE%, %CODIGO_POSTAL_CLIENTE%</w:t>
+            </w:r>
+            <w:r w:rsidRPr="00095FF9">
+                <w:rPr>
+                    <w:noProof/>
+                </w:rPr>
+                <w:br/>
+                <w:t>RFC: %RFC_CLIENTE%</w:t>
+            </w:r>
+        </w:p>
+        <w:p w14:paraId="55DD9A15" w14:textId="77777777" w:rsidR="00095FF9" w:rsidRPr="00095FF9"
+             w:rsidRDefault="00095FF9" w:rsidP="00095FF9">
+            <w:pPr>
+                <w:rPr>
+                    <w:noProof/>
+                </w:rPr>
+            </w:pPr>
+            <w:r w:rsidRPr="00095FF9">
+                <w:rPr>
+                    <w:noProof/>
+                </w:rPr>
+                <w:pict w14:anchorId="35F0935B">
+                    <v:rect id="_x0000_i1090" style="width:0;height:1.5pt" o:hralign="center" o:hrstd="t" o:hr="t"
+                            fillcolor="#a0a0a0" stroked="f"/>
+                </w:pict>
+            </w:r>
+        </w:p>
+        <w:p w14:paraId="316CF48B" w14:textId="77777777" w:rsidR="00095FF9" w:rsidRPr="00095FF9"
+             w:rsidRDefault="00095FF9" w:rsidP="00095FF9">
+            <w:pPr>
+                <w:rPr>
+                    <w:b/>
+                    <w:bCs/>
+                    <w:noProof/>
+                </w:rPr>
+            </w:pPr>
+            <w:r w:rsidRPr="00095FF9">
+                <w:rPr>
+                    <w:b/>
+                    <w:bCs/>
+                    <w:noProof/>
+                </w:rPr>
+                <w:t>DETALLE DE SERVICIOS/PRODUCTOS</w:t>
+            </w:r>
+        </w:p>
+        <w:tbl>
+            <w:tblPr>
+                <w:tblStyle w:val="Tablaconcuadrcula1clara"/>
+                <w:tblW w:w="0" w:type="auto"/>
+                <w:tblLook w:val="04A0" w:firstRow="1" w:lastRow="0" w:firstColumn="1" w:lastColumn="0" w:noHBand="0"
+                           w:noVBand="1"/>
+            </w:tblPr>
+            <w:tblGrid>
+                <w:gridCol w:w="2217"/>
+                <w:gridCol w:w="1794"/>
+                <w:gridCol w:w="2052"/>
+                <w:gridCol w:w="1875"/>
+            </w:tblGrid>
+            <w:tr w:rsidR="00095FF9" w:rsidRPr="00095FF9" w14:paraId="507C5843" w14:textId="77777777"
+                  w:rsidTr="00095FF9">
+                <w:trPr>
+                    <w:cnfStyle w:val="100000000000" w:firstRow="1" w:lastRow="0" w:firstColumn="0" w:lastColumn="0"
+                                w:oddVBand="0" w:evenVBand="0" w:oddHBand="0" w:evenHBand="0" w:firstRowFirstColumn="0"
+                                w:firstRowLastColumn="0" w:lastRowFirstColumn="0" w:lastRowLastColumn="0"/>
+                </w:trPr>
+                <w:tc>
+                    <w:tcPr>
+                        <w:cnfStyle w:val="001000000000" w:firstRow="0" w:lastRow="0" w:firstColumn="1" w:lastColumn="0"
+                                    w:oddVBand="0" w:evenVBand="0" w:oddHBand="0" w:evenHBand="0"
+                                    w:firstRowFirstColumn="0" w:firstRowLastColumn="0" w:lastRowFirstColumn="0"
+                                    w:lastRowLastColumn="0"/>
+                        <w:tcW w:w="0" w:type="auto"/>
+                        <w:hideMark/>
+                    </w:tcPr>
+                    <w:p w14:paraId="3BEE34F7" w14:textId="77777777" w:rsidR="00095FF9" w:rsidRPr="00095FF9"
+                         w:rsidRDefault="00095FF9" w:rsidP="00095FF9">
+                        <w:pPr>
+                            <w:rPr>
+                                <w:noProof/>
+                            </w:rPr>
+                        </w:pPr>
+                        <w:r w:rsidRPr="00095FF9">
+                            <w:rPr>
+                                <w:noProof/>
+                            </w:rPr>
+                            <w:t>DESCRIPCIÓN</w:t>
+                        </w:r>
+                    </w:p>
+                </w:tc>
+                <w:tc>
+                    <w:tcPr>
+                        <w:tcW w:w="0" w:type="auto"/>
+                        <w:hideMark/>
+                    </w:tcPr>
+                    <w:p w14:paraId="3C72B19C" w14:textId="77777777" w:rsidR="00095FF9" w:rsidRPr="00095FF9"
+                         w:rsidRDefault="00095FF9" w:rsidP="00095FF9">
+                        <w:pPr>
+                            <w:cnfStyle w:val="100000000000" w:firstRow="1" w:lastRow="0" w:firstColumn="0"
+                                        w:lastColumn="0" w:oddVBand="0" w:evenVBand="0" w:oddHBand="0" w:evenHBand="0"
+                                        w:firstRowFirstColumn="0" w:firstRowLastColumn="0" w:lastRowFirstColumn="0"
+                                        w:lastRowLastColumn="0"/>
+                            <w:rPr>
+                                <w:noProof/>
+                            </w:rPr>
+                        </w:pPr>
+                        <w:r w:rsidRPr="00095FF9">
+                            <w:rPr>
+                                <w:noProof/>
+                            </w:rPr>
+                            <w:t>CANTIDAD</w:t>
+                        </w:r>
+                    </w:p>
+                </w:tc>
+                <w:tc>
+                    <w:tcPr>
+                        <w:tcW w:w="0" w:type="auto"/>
+                        <w:hideMark/>
+                    </w:tcPr>
+                    <w:p w14:paraId="17148B43" w14:textId="77777777" w:rsidR="00095FF9" w:rsidRPr="00095FF9"
+                         w:rsidRDefault="00095FF9" w:rsidP="00095FF9">
+                        <w:pPr>
+                            <w:cnfStyle w:val="100000000000" w:firstRow="1" w:lastRow="0" w:firstColumn="0"
+                                        w:lastColumn="0" w:oddVBand="0" w:evenVBand="0" w:oddHBand="0" w:evenHBand="0"
+                                        w:firstRowFirstColumn="0" w:firstRowLastColumn="0" w:lastRowFirstColumn="0"
+                                        w:lastRowLastColumn="0"/>
+                            <w:rPr>
+                                <w:noProof/>
+                            </w:rPr>
+                        </w:pPr>
+                        <w:r w:rsidRPr="00095FF9">
+                            <w:rPr>
+                                <w:noProof/>
+                            </w:rPr>
+                            <w:t>PRECIO UNITARIO</w:t>
+                        </w:r>
+                    </w:p>
+                </w:tc>
+                <w:tc>
+                    <w:tcPr>
+                        <w:tcW w:w="0" w:type="auto"/>
+                        <w:hideMark/>
+                    </w:tcPr>
+                    <w:p w14:paraId="0A2F37CD" w14:textId="77777777" w:rsidR="00095FF9" w:rsidRPr="00095FF9"
+                         w:rsidRDefault="00095FF9" w:rsidP="00095FF9">
+                        <w:pPr>
+                            <w:cnfStyle w:val="100000000000" w:firstRow="1" w:lastRow="0" w:firstColumn="0"
+                                        w:lastColumn="0" w:oddVBand="0" w:evenVBand="0" w:oddHBand="0" w:evenHBand="0"
+                                        w:firstRowFirstColumn="0" w:firstRowLastColumn="0" w:lastRowFirstColumn="0"
+                                        w:lastRowLastColumn="0"/>
+                            <w:rPr>
+                                <w:noProof/>
+                            </w:rPr>
+                        </w:pPr>
+                        <w:r w:rsidRPr="00095FF9">
+                            <w:rPr>
+                                <w:noProof/>
+                            </w:rPr>
+                            <w:t>SUBTOTAL</w:t>
+                        </w:r>
+                    </w:p>
+                </w:tc>
+            </w:tr>
+            <w:tr w:rsidR="00095FF9" w:rsidRPr="00095FF9" w14:paraId="7A007E4E" w14:textId="77777777"
+                  w:rsidTr="00095FF9">
+                <w:tc>
+                    <w:tcPr>
+                        <w:cnfStyle w:val="001000000000" w:firstRow="0" w:lastRow="0" w:firstColumn="1" w:lastColumn="0"
+                                    w:oddVBand="0" w:evenVBand="0" w:oddHBand="0" w:evenHBand="0"
+                                    w:firstRowFirstColumn="0" w:firstRowLastColumn="0" w:lastRowFirstColumn="0"
+                                    w:lastRowLastColumn="0"/>
+                        <w:tcW w:w="0" w:type="auto"/>
+                        <w:hideMark/>
+                    </w:tcPr>
+                    <w:p w14:paraId="4D52E34C" w14:textId="77777777" w:rsidR="00095FF9" w:rsidRPr="00095FF9"
+                         w:rsidRDefault="00095FF9" w:rsidP="00095FF9">
+                        <w:pPr>
+                            <w:rPr>
+                                <w:noProof/>
+                            </w:rPr>
+                        </w:pPr>
+                        <w:r w:rsidRPr="00095FF9">
+                            <w:rPr>
+                                <w:noProof/>
+                            </w:rPr>
+                            <w:t>%DESCRIPCION_1%</w:t>
+                        </w:r>
+                    </w:p>
+                </w:tc>
+                <w:tc>
+                    <w:tcPr>
+                        <w:tcW w:w="0" w:type="auto"/>
+                        <w:hideMark/>
+                    </w:tcPr>
+                    <w:p w14:paraId="7FE6B618" w14:textId="77777777" w:rsidR="00095FF9" w:rsidRPr="00095FF9"
+                         w:rsidRDefault="00095FF9" w:rsidP="00095FF9">
+                        <w:pPr>
+                            <w:cnfStyle w:val="000000000000" w:firstRow="0" w:lastRow="0" w:firstColumn="0"
+                                        w:lastColumn="0" w:oddVBand="0" w:evenVBand="0" w:oddHBand="0" w:evenHBand="0"
+                                        w:firstRowFirstColumn="0" w:firstRowLastColumn="0" w:lastRowFirstColumn="0"
+                                        w:lastRowLastColumn="0"/>
+                            <w:rPr>
+                                <w:noProof/>
+                            </w:rPr>
+                        </w:pPr>
+                        <w:r w:rsidRPr="00095FF9">
+                            <w:rPr>
+                                <w:noProof/>
+                            </w:rPr>
+                            <w:t>%CANTIDAD_1%</w:t>
+                        </w:r>
+                    </w:p>
+                </w:tc>
+                <w:tc>
+                    <w:tcPr>
+                        <w:tcW w:w="0" w:type="auto"/>
+                        <w:hideMark/>
+                    </w:tcPr>
+                    <w:p w14:paraId="50E4AE9A" w14:textId="77777777" w:rsidR="00095FF9" w:rsidRPr="00095FF9"
+                         w:rsidRDefault="00095FF9" w:rsidP="00095FF9">
+                        <w:pPr>
+                            <w:cnfStyle w:val="000000000000" w:firstRow="0" w:lastRow="0" w:firstColumn="0"
+                                        w:lastColumn="0" w:oddVBand="0" w:evenVBand="0" w:oddHBand="0" w:evenHBand="0"
+                                        w:firstRowFirstColumn="0" w:firstRowLastColumn="0" w:lastRowFirstColumn="0"
+                                        w:lastRowLastColumn="0"/>
+                            <w:rPr>
+                                <w:noProof/>
+                            </w:rPr>
+                        </w:pPr>
+                        <w:r w:rsidRPr="00095FF9">
+                            <w:rPr>
+                                <w:noProof/>
+                            </w:rPr>
+                            <w:t>$%PRECIO_1%</w:t>
+                        </w:r>
+                    </w:p>
+                </w:tc>
+                <w:tc>
+                    <w:tcPr>
+                        <w:tcW w:w="0" w:type="auto"/>
+                        <w:hideMark/>
+                    </w:tcPr>
+                    <w:p w14:paraId="700B3BC2" w14:textId="77777777" w:rsidR="00095FF9" w:rsidRPr="00095FF9"
+                         w:rsidRDefault="00095FF9" w:rsidP="00095FF9">
+                        <w:pPr>
+                            <w:cnfStyle w:val="000000000000" w:firstRow="0" w:lastRow="0" w:firstColumn="0"
+                                        w:lastColumn="0" w:oddVBand="0" w:evenVBand="0" w:oddHBand="0" w:evenHBand="0"
+                                        w:firstRowFirstColumn="0" w:firstRowLastColumn="0" w:lastRowFirstColumn="0"
+                                        w:lastRowLastColumn="0"/>
+                            <w:rPr>
+                                <w:noProof/>
+                            </w:rPr>
+                        </w:pPr>
+                        <w:r w:rsidRPr="00095FF9">
+                            <w:rPr>
+                                <w:noProof/>
+                            </w:rPr>
+                            <w:t>$%SUBTOTAL_1%</w:t>
+                        </w:r>
+                    </w:p>
+                </w:tc>
+            </w:tr>
+            <w:tr w:rsidR="00095FF9" w:rsidRPr="00095FF9" w14:paraId="462E7148" w14:textId="77777777"
+                  w:rsidTr="00095FF9">
+                <w:tc>
+                    <w:tcPr>
+                        <w:cnfStyle w:val="001000000000" w:firstRow="0" w:lastRow="0" w:firstColumn="1" w:lastColumn="0"
+                                    w:oddVBand="0" w:evenVBand="0" w:oddHBand="0" w:evenHBand="0"
+                                    w:firstRowFirstColumn="0" w:firstRowLastColumn="0" w:lastRowFirstColumn="0"
+                                    w:lastRowLastColumn="0"/>
+                        <w:tcW w:w="0" w:type="auto"/>
+                        <w:hideMark/>
+                    </w:tcPr>
+                    <w:p w14:paraId="7FFA67D9" w14:textId="77777777" w:rsidR="00095FF9" w:rsidRPr="00095FF9"
+                         w:rsidRDefault="00095FF9" w:rsidP="00095FF9">
+                        <w:pPr>
+                            <w:rPr>
+                                <w:noProof/>
+                            </w:rPr>
+                        </w:pPr>
+                        <w:r w:rsidRPr="00095FF9">
+                            <w:rPr>
+                                <w:noProof/>
+                            </w:rPr>
+                            <w:t>%DESCRIPCION_2%</w:t>
+                        </w:r>
+                    </w:p>
+                </w:tc>
+                <w:tc>
+                    <w:tcPr>
+                        <w:tcW w:w="0" w:type="auto"/>
+                        <w:hideMark/>
+                    </w:tcPr>
+                    <w:p w14:paraId="446EF73A" w14:textId="77777777" w:rsidR="00095FF9" w:rsidRPr="00095FF9"
+                         w:rsidRDefault="00095FF9" w:rsidP="00095FF9">
+                        <w:pPr>
+                            <w:cnfStyle w:val="000000000000" w:firstRow="0" w:lastRow="0" w:firstColumn="0"
+                                        w:lastColumn="0" w:oddVBand="0" w:evenVBand="0" w:oddHBand="0" w:evenHBand="0"
+                                        w:firstRowFirstColumn="0" w:firstRowLastColumn="0" w:lastRowFirstColumn="0"
+                                        w:lastRowLastColumn="0"/>
+                            <w:rPr>
+                                <w:noProof/>
+                            </w:rPr>
+                        </w:pPr>
+                        <w:r w:rsidRPr="00095FF9">
+                            <w:rPr>
+                                <w:noProof/>
+                            </w:rPr>
+                            <w:t>%CANTIDAD_2%</w:t>
+                        </w:r>
+                    </w:p>
+                </w:tc>
+                <w:tc>
+                    <w:tcPr>
+                        <w:tcW w:w="0" w:type="auto"/>
+                        <w:hideMark/>
+                    </w:tcPr>
+                    <w:p w14:paraId="700F4E99" w14:textId="77777777" w:rsidR="00095FF9" w:rsidRPr="00095FF9"
+                         w:rsidRDefault="00095FF9" w:rsidP="00095FF9">
+                        <w:pPr>
+                            <w:cnfStyle w:val="000000000000" w:firstRow="0" w:lastRow="0" w:firstColumn="0"
+                                        w:lastColumn="0" w:oddVBand="0" w:evenVBand="0" w:oddHBand="0" w:evenHBand="0"
+                                        w:firstRowFirstColumn="0" w:firstRowLastColumn="0" w:lastRowFirstColumn="0"
+                                        w:lastRowLastColumn="0"/>
+                            <w:rPr>
+                                <w:noProof/>
+                            </w:rPr>
+                        </w:pPr>
+                        <w:r w:rsidRPr="00095FF9">
+                            <w:rPr>
+                                <w:noProof/>
+                            </w:rPr>
+                            <w:t>$%PRECIO_2%</w:t>
+                        </w:r>
+                    </w:p>
+                </w:tc>
+                <w:tc>
+                    <w:tcPr>
+                        <w:tcW w:w="0" w:type="auto"/>
+                        <w:hideMark/>
+                    </w:tcPr>
+                    <w:p w14:paraId="16473E51" w14:textId="77777777" w:rsidR="00095FF9" w:rsidRPr="00095FF9"
+                         w:rsidRDefault="00095FF9" w:rsidP="00095FF9">
+                        <w:pPr>
+                            <w:cnfStyle w:val="000000000000" w:firstRow="0" w:lastRow="0" w:firstColumn="0"
+                                        w:lastColumn="0" w:oddVBand="0" w:evenVBand="0" w:oddHBand="0" w:evenHBand="0"
+                                        w:firstRowFirstColumn="0" w:firstRowLastColumn="0" w:lastRowFirstColumn="0"
+                                        w:lastRowLastColumn="0"/>
+                            <w:rPr>
+                                <w:noProof/>
+                            </w:rPr>
+                        </w:pPr>
+                        <w:r w:rsidRPr="00095FF9">
+                            <w:rPr>
+                                <w:noProof/>
+                            </w:rPr>
+                            <w:t>$%SUBTOTAL_2%</w:t>
+                        </w:r>
+                    </w:p>
+                </w:tc>
+            </w:tr>
+            <w:tr w:rsidR="00095FF9" w:rsidRPr="00095FF9" w14:paraId="09711B4E" w14:textId="77777777"
+                  w:rsidTr="00095FF9">
+                <w:tc>
+                    <w:tcPr>
+                        <w:cnfStyle w:val="001000000000" w:firstRow="0" w:lastRow="0" w:firstColumn="1" w:lastColumn="0"
+                                    w:oddVBand="0" w:evenVBand="0" w:oddHBand="0" w:evenHBand="0"
+                                    w:firstRowFirstColumn="0" w:firstRowLastColumn="0" w:lastRowFirstColumn="0"
+                                    w:lastRowLastColumn="0"/>
+                        <w:tcW w:w="0" w:type="auto"/>
+                        <w:hideMark/>
+                    </w:tcPr>
+                    <w:p w14:paraId="7EBCB869" w14:textId="77777777" w:rsidR="00095FF9" w:rsidRPr="00095FF9"
+                         w:rsidRDefault="00095FF9" w:rsidP="00095FF9">
+                        <w:pPr>
+                            <w:rPr>
+                                <w:noProof/>
+                            </w:rPr>
+                        </w:pPr>
+                        <w:r w:rsidRPr="00095FF9">
+                            <w:rPr>
+                                <w:noProof/>
+                            </w:rPr>
+                            <w:t>%DESCRIPCION_3%</w:t>
+                        </w:r>
+                    </w:p>
+                </w:tc>
+                <w:tc>
+                    <w:tcPr>
+                        <w:tcW w:w="0" w:type="auto"/>
+                        <w:hideMark/>
+                    </w:tcPr>
+                    <w:p w14:paraId="28FB8B82" w14:textId="77777777" w:rsidR="00095FF9" w:rsidRPr="00095FF9"
+                         w:rsidRDefault="00095FF9" w:rsidP="00095FF9">
+                        <w:pPr>
+                            <w:cnfStyle w:val="000000000000" w:firstRow="0" w:lastRow="0" w:firstColumn="0"
+                                        w:lastColumn="0" w:oddVBand="0" w:evenVBand="0" w:oddHBand="0" w:evenHBand="0"
+                                        w:firstRowFirstColumn="0" w:firstRowLastColumn="0" w:lastRowFirstColumn="0"
+                                        w:lastRowLastColumn="0"/>
+                            <w:rPr>
+                                <w:noProof/>
+                            </w:rPr>
+                        </w:pPr>
+                        <w:r w:rsidRPr="00095FF9">
+                            <w:rPr>
+                                <w:noProof/>
+                            </w:rPr>
+                            <w:t>%CANTIDAD_3%</w:t>
+                        </w:r>
+                    </w:p>
+                </w:tc>
+                <w:tc>
+                    <w:tcPr>
+                        <w:tcW w:w="0" w:type="auto"/>
+                        <w:hideMark/>
+                    </w:tcPr>
+                    <w:p w14:paraId="5523BB57" w14:textId="77777777" w:rsidR="00095FF9" w:rsidRPr="00095FF9"
+                         w:rsidRDefault="00095FF9" w:rsidP="00095FF9">
+                        <w:pPr>
+                            <w:cnfStyle w:val="000000000000" w:firstRow="0" w:lastRow="0" w:firstColumn="0"
+                                        w:lastColumn="0" w:oddVBand="0" w:evenVBand="0" w:oddHBand="0" w:evenHBand="0"
+                                        w:firstRowFirstColumn="0" w:firstRowLastColumn="0" w:lastRowFirstColumn="0"
+                                        w:lastRowLastColumn="0"/>
+                            <w:rPr>
+                                <w:noProof/>
+                            </w:rPr>
+                        </w:pPr>
+                        <w:r w:rsidRPr="00095FF9">
+                            <w:rPr>
+                                <w:noProof/>
+                            </w:rPr>
+                            <w:t>$%PRECIO_3%</w:t>
+                        </w:r>
+                    </w:p>
+                </w:tc>
+                <w:tc>
+                    <w:tcPr>
+                        <w:tcW w:w="0" w:type="auto"/>
+                        <w:hideMark/>
+                    </w:tcPr>
+                    <w:p w14:paraId="56D6CC86" w14:textId="77777777" w:rsidR="00095FF9" w:rsidRPr="00095FF9"
+                         w:rsidRDefault="00095FF9" w:rsidP="00095FF9">
+                        <w:pPr>
+                            <w:cnfStyle w:val="000000000000" w:firstRow="0" w:lastRow="0" w:firstColumn="0"
+                                        w:lastColumn="0" w:oddVBand="0" w:evenVBand="0" w:oddHBand="0" w:evenHBand="0"
+                                        w:firstRowFirstColumn="0" w:firstRowLastColumn="0" w:lastRowFirstColumn="0"
+                                        w:lastRowLastColumn="0"/>
+                            <w:rPr>
+                                <w:noProof/>
+                            </w:rPr>
+                        </w:pPr>
+                        <w:r w:rsidRPr="00095FF9">
+                            <w:rPr>
+                                <w:noProof/>
+                            </w:rPr>
+                            <w:t>$%SUBTOTAL_3%</w:t>
+                        </w:r>
+                    </w:p>
+                </w:tc>
+            </w:tr>
+        </w:tbl>
+        <w:p w14:paraId="53314505" w14:textId="77777777" w:rsidR="00095FF9" w:rsidRPr="00095FF9"
+             w:rsidRDefault="00095FF9" w:rsidP="00095FF9">
+            <w:pPr>
+                <w:rPr>
+                    <w:noProof/>
+                </w:rPr>
+            </w:pPr>
+            <w:r w:rsidRPr="00095FF9">
+                <w:rPr>
+                    <w:noProof/>
+                </w:rPr>
+                <w:pict w14:anchorId="6951ED1D">
+                    <v:rect id="_x0000_i1091" style="width:0;height:1.5pt" o:hralign="center" o:hrstd="t" o:hr="t"
+                            fillcolor="#a0a0a0" stroked="f"/>
+                </w:pict>
+            </w:r>
+        </w:p>
+        <w:p w14:paraId="2431A7CF" w14:textId="77777777" w:rsidR="00095FF9" w:rsidRPr="00095FF9"
+             w:rsidRDefault="00095FF9" w:rsidP="00095FF9">
+            <w:pPr>
+                <w:rPr>
+                    <w:noProof/>
+                </w:rPr>
+            </w:pPr>
+            <w:r w:rsidRPr="00095FF9">
+                <w:rPr>
+                    <w:b/>
+                    <w:bCs/>
+                    <w:noProof/>
+                </w:rPr>
+                <w:t>SUBTOTAL:</w:t>
+            </w:r>
+            <w:r w:rsidRPr="00095FF9">
+                <w:rPr>
+                    <w:noProof/>
+                </w:rPr>
+                <w:t xml:space="preserve"> $%SUBTOTAL_TOTAL%</w:t>
+            </w:r>
+            <w:r w:rsidRPr="00095FF9">
+                <w:rPr>
+                    <w:noProof/>
+                </w:rPr>
+                <w:br/>
+            </w:r>
+            <w:r w:rsidRPr="00095FF9">
+                <w:rPr>
+                    <w:b/>
+                    <w:bCs/>
+                    <w:noProof/>
+                </w:rPr>
+                <w:t>IVA (16%):</w:t>
+            </w:r>
+            <w:r w:rsidRPr="00095FF9">
+                <w:rPr>
+                    <w:noProof/>
+                </w:rPr>
+                <w:t xml:space="preserve"> $%IVA%</w:t>
+            </w:r>
+            <w:r w:rsidRPr="00095FF9">
+                <w:rPr>
+                    <w:noProof/>
+                </w:rPr>
+                <w:br/>
+            </w:r>
+            <w:r w:rsidRPr="00095FF9">
+                <w:rPr>
+                    <w:b/>
+                    <w:bCs/>
+                    <w:noProof/>
+                </w:rPr>
+                <w:t>TOTAL:</w:t>
+            </w:r>
+            <w:r w:rsidRPr="00095FF9">
+                <w:rPr>
+                    <w:noProof/>
+                </w:rPr>
+                <w:t xml:space="preserve"> $%TOTAL_FINAL%</w:t>
+            </w:r>
+        </w:p>
+        <w:p w14:paraId="1FFF859F" w14:textId="77777777" w:rsidR="00095FF9" w:rsidRPr="00095FF9"
+             w:rsidRDefault="00095FF9" w:rsidP="00095FF9">
+            <w:pPr>
+                <w:rPr>
+                    <w:noProof/>
+                </w:rPr>
+            </w:pPr>
+            <w:r w:rsidRPr="00095FF9">
+                <w:rPr>
+                    <w:noProof/>
+                </w:rPr>
+                <w:pict w14:anchorId="07025053">
+                    <v:rect id="_x0000_i1092" style="width:0;height:1.5pt" o:hralign="center" o:hrstd="t" o:hr="t"
+                            fillcolor="#a0a0a0" stroked="f"/>
+                </w:pict>
+            </w:r>
+        </w:p>
+        <w:p w14:paraId="28B5DAF0" w14:textId="77777777" w:rsidR="00095FF9" w:rsidRPr="00095FF9"
+             w:rsidRDefault="00095FF9" w:rsidP="00095FF9">
+            <w:pPr>
+                <w:rPr>
+                    <w:noProof/>
+                </w:rPr>
+            </w:pPr>
+            <w:r w:rsidRPr="00095FF9">
+                <w:rPr>
+                    <w:b/>
+                    <w:bCs/>
+                    <w:noProof/>
+                </w:rPr>
+                <w:t>FORMA DE PAGO:</w:t>
+            </w:r>
+            <w:r w:rsidRPr="00095FF9">
+                <w:rPr>
+                    <w:noProof/>
+                </w:rPr>
+                <w:t xml:space="preserve"> %FORMA_PAGO%</w:t>
+            </w:r>
+            <w:r w:rsidRPr="00095FF9">
+                <w:rPr>
+                    <w:noProof/>
+                </w:rPr>
+                <w:br/>
+            </w:r>
+            <w:r w:rsidRPr="00095FF9">
+                <w:rPr>
+                    <w:b/>
+                    <w:bCs/>
+                    <w:noProof/>
+                </w:rPr>
+                <w:t>MÉTODO DE PAGO:</w:t>
+            </w:r>
+            <w:r w:rsidRPr="00095FF9">
+                <w:rPr>
+                    <w:noProof/>
+                </w:rPr>
+                <w:t xml:space="preserve"> %METODO_PAGO%</w:t>
+            </w:r>
+        </w:p>
+        <w:p w14:paraId="639CE92D" w14:textId="77777777" w:rsidR="00095FF9" w:rsidRPr="00095FF9"
+             w:rsidRDefault="00095FF9" w:rsidP="00095FF9">
+            <w:pPr>
+                <w:rPr>
+                    <w:noProof/>
+                </w:rPr>
+            </w:pPr>
+            <w:r w:rsidRPr="00095FF9">
+                <w:rPr>
+                    <w:noProof/>
+                </w:rPr>
+                <w:pict w14:anchorId="7ED02B02">
+                    <v:rect id="_x0000_i1093" style="width:0;height:1.5pt" o:hralign="center" o:hrstd="t" o:hr="t"
+                            fillcolor="#a0a0a0" stroked="f"/>
+                </w:pict>
+            </w:r>
+        </w:p>
+        <w:p w14:paraId="15AA41D6" w14:textId="77777777" w:rsidR="00095FF9" w:rsidRPr="00095FF9"
+             w:rsidRDefault="00095FF9" w:rsidP="00095FF9">
+            <w:pPr>
+                <w:rPr>
+                    <w:noProof/>
+                </w:rPr>
+            </w:pPr>
+            <w:r w:rsidRPr="00095FF9">
+                <w:rPr>
+                    <w:b/>
+                    <w:bCs/>
+                    <w:noProof/>
+                </w:rPr>
+                <w:t>CONDICIONES:</w:t>
+            </w:r>
+        </w:p>
+        <w:p w14:paraId="3FAC6417" w14:textId="77777777" w:rsidR="00095FF9" w:rsidRPr="00095FF9"
+             w:rsidRDefault="00095FF9" w:rsidP="00095FF9">
+            <w:pPr>
+                <w:numPr>
+                    <w:ilvl w:val="0"/>
+                    <w:numId w:val="1"/>
+                </w:numPr>
+                <w:rPr>
+                    <w:noProof/>
+                </w:rPr>
+            </w:pPr>
+            <w:r w:rsidRPr="00095FF9">
+                <w:rPr>
+                    <w:noProof/>
+                </w:rPr>
+                <w:t>%CONDICION_1%</w:t>
+            </w:r>
+        </w:p>
+        <w:p w14:paraId="5388ACC8" w14:textId="77777777" w:rsidR="00095FF9" w:rsidRPr="00095FF9"
+             w:rsidRDefault="00095FF9" w:rsidP="00095FF9">
+            <w:pPr>
+                <w:numPr>
+                    <w:ilvl w:val="0"/>
+                    <w:numId w:val="1"/>
+                </w:numPr>
+                <w:rPr>
+                    <w:noProof/>
+                </w:rPr>
+            </w:pPr>
+            <w:r w:rsidRPr="00095FF9">
+                <w:rPr>
+                    <w:noProof/>
+                </w:rPr>
+                <w:t>%CONDICION_2%</w:t>
+            </w:r>
+        </w:p>
+        <w:p w14:paraId="3D595A1C" w14:textId="77777777" w:rsidR="00095FF9" w:rsidRPr="00095FF9"
+             w:rsidRDefault="00095FF9" w:rsidP="00095FF9">
+            <w:pPr>
+                <w:numPr>
+                    <w:ilvl w:val="0"/>
+                    <w:numId w:val="1"/>
+                </w:numPr>
+                <w:rPr>
+                    <w:noProof/>
+                </w:rPr>
+            </w:pPr>
+            <w:r w:rsidRPr="00095FF9">
+                <w:rPr>
+                    <w:noProof/>
+                </w:rPr>
+                <w:t>%CONDICION_3%</w:t>
+            </w:r>
+        </w:p>
+        <w:p w14:paraId="27E2BBC4" w14:textId="77777777" w:rsidR="00095FF9" w:rsidRPr="00095FF9"
+             w:rsidRDefault="00095FF9" w:rsidP="00095FF9">
+            <w:pPr>
+                <w:rPr>
+                    <w:noProof/>
+                </w:rPr>
+            </w:pPr>
+            <w:r w:rsidRPr="00095FF9">
+                <w:rPr>
+                    <w:noProof/>
+                </w:rPr>
+                <w:pict w14:anchorId="130EE809">
+                    <v:rect id="_x0000_i1094" style="width:0;height:1.5pt" o:hralign="center" o:hrstd="t" o:hr="t"
+                            fillcolor="#a0a0a0" stroked="f"/>
+                </w:pict>
+            </w:r>
+        </w:p>
+        <w:p w14:paraId="404A0EA4" w14:textId="77777777" w:rsidR="00095FF9" w:rsidRPr="00095FF9"
+             w:rsidRDefault="00095FF9" w:rsidP="00095FF9">
+            <w:pPr>
+                <w:rPr>
+                    <w:noProof/>
+                </w:rPr>
+            </w:pPr>
+            <w:r w:rsidRPr="00095FF9">
+                <w:rPr>
+                    <w:b/>
+                    <w:bCs/>
+                    <w:noProof/>
+                </w:rPr>
+                <w:t>OBSERVACIONES:</w:t>
+            </w:r>
+            <w:r w:rsidRPr="00095FF9">
+                <w:rPr>
+                    <w:noProof/>
+                </w:rPr>
+                <w:br/>
+                <w:t>%OBSERVACIONES%</w:t>
+            </w:r>
+        </w:p>
+        <w:p w14:paraId="74208B82" w14:textId="77777777" w:rsidR="00095FF9" w:rsidRPr="00095FF9"
+             w:rsidRDefault="00095FF9" w:rsidP="00095FF9">
+            <w:pPr>
+                <w:rPr>
+                    <w:noProof/>
+                </w:rPr>
+            </w:pPr>
+            <w:r w:rsidRPr="00095FF9">
+                <w:rPr>
+                    <w:noProof/>
+                </w:rPr>
+                <w:pict w14:anchorId="3DE861EF">
+                    <v:rect id="_x0000_i1095" style="width:0;height:1.5pt" o:hralign="center" o:hrstd="t" o:hr="t"
+                            fillcolor="#a0a0a0" stroked="f"/>
+                </w:pict>
+            </w:r>
+        </w:p>
+        <w:p w14:paraId="1F94E394" w14:textId="77777777" w:rsidR="00095FF9" w:rsidRPr="00095FF9"
+             w:rsidRDefault="00095FF9" w:rsidP="00095FF9">
+            <w:pPr>
+                <w:rPr>
+                    <w:noProof/>
+                </w:rPr>
+            </w:pPr>
+            <w:r w:rsidRPr="00095FF9">
+                <w:rPr>
+                    <w:i/>
+                    <w:iCs/>
+                    <w:noProof/>
+                </w:rPr>
+                <w:t>Gracias por su preferencia</w:t>
+            </w:r>
+        </w:p>
+        <w:p w14:paraId="2DEB673A" w14:textId="77777777" w:rsidR="00095FF9" w:rsidRPr="00095FF9"
+             w:rsidRDefault="00095FF9" w:rsidP="00095FF9">
+            <w:pPr>
+                <w:rPr>
+                    <w:noProof/>
+                </w:rPr>
+            </w:pPr>
+            <w:r w:rsidRPr="00095FF9">
+                <w:rPr>
+                    <w:b/>
+                    <w:bCs/>
+                    <w:noProof/>
+                </w:rPr>
+                <w:t>%NOMBRE_EMPRESA%</w:t>
+            </w:r>
+        </w:p>
+        <w:p w14:paraId="41A7C946" w14:textId="60B06943" w:rsidR="00F47E51" w:rsidRPr="00095FF9"
+             w:rsidRDefault="00F47E51" w:rsidP="00095FF9"/>
+        <w:sectPr w:rsidR="00F47E51" w:rsidRPr="00095FF9">
+            <w:pgSz w:w="12240" w:h="15840"/>
+            <w:pgMar w:top="1417" w:right="1701" w:bottom="1417" w:left="1701" w:header="708" w:footer="708"
+                     w:gutter="0"/>
+            <w:cols w:space="708"/>
+            <w:docGrid w:linePitch="360"/>
+        </w:sectPr>
+    </w:body>
+</w:document>
